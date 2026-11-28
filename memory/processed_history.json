@@ -15,6 +15,11 @@
       "video_id": "2842428585",
       "source_url": "https://www.twitch.tv/theburntpeanut/clip/CuteBlindingSandwichKevinTurtle-StfZX5EDlf9jn5_j",
       "processed_at": "2026-11-22T04:38:47.426635+00:00"
+    },
+    {
+      "video_id": "1242848888",
+      "source_url": "https://www.twitch.tv/caseoh_/clip/EntertainingArtisticPuffinJKanStyle-sa4sq_vfsuzt0vZI",
+      "processed_at": "2026-11-28T23:21:36.570240+00:00"
     }
   ],
   "published_clips": [
@@ -300,12 +305,52 @@
         }
       },
       "evaluated": true
+    },
+    {
+      "clip_id": "1242848888_0_26",
+      "video_id": "1242848888",
+      "source_url": "https://www.twitch.tv/caseoh_/clip/EntertainingArtisticPuffinJKanStyle-sa4sq_vfsuzt0vZI",
+      "engine_used": "gtaclipper_split",
+      "score": 90,
+      "hook_archetype": "streamer_chaos_reaction",
+      "hook_banner": "ABSOLUTE GTA CHAOS",
+      "caption_preset": "gtaclipper_pill",
+      "duration_sec": 21.33,
+      "scheduled_at": "2026-11-28T23:21:36Z",
+      "provider": "upload_post",
+      "request_id": "57c0d377fe5a4e4091ffe42ab7921353",
+      "published_platforms": [
+        "youtube"
+      ],
+      "status": "published_or_queued",
+      "platforms": {
+        "youtube": {
+          "title": "CaseOh's Hilarious Reaction to GTA 6 Gameplay! #Shorts",
+          "description": "ABSOLUTE GTA CHAOS — CaseOh reacting to GTA 6 gameplay\nCredit: caseoh_\n\nOn a scale of 1-10, how chaotic is CaseOh here?\n\n#GTA6 #CaseOh #Gaming #StreamerMoments #GTA6Gameplay #ViralGaming",
+          "first_comment": "On a scale of 1-10, how chaotic is CaseOh here?",
+          "privacyStatus": "public",
+          "categoryId": "20",
+          "publishAt": "2026-11-28T23:21:36Z"
+        },
+        "tiktok": {
+          "caption": "CaseOh is NOT ready for GTA 6 💀😂 On a scale of 1-10, how chaotic is CaseOh here? #GTA6 #CaseOh #Gaming #StreamerMoments #GTA6Gameplay #ViralGaming",
+          "post_mode": "MEDIA_UPLOAD",
+          "scheduled_at": "2026-11-28T23:21:36Z"
+        },
+        "instagram": {
+          "caption": "CaseOh’s reaction to GTA 6 gameplay is absolute gold. You won't believe his reaction to the chaos! 💀🎮 #CaseOh #GTA6 #GamingMoments #Funny\nCredit: caseoh_\n\nOn a scale of 1-10, how chaotic is CaseOh here?\n\n#GTA6 #CaseOh #Gaming #StreamerMoments #GTA6Gameplay #ViralGaming",
+          "media_type": "REELS",
+          "scheduled_at": "2026-11-28T23:21:36Z"
+        }
+      },
+      "metrics_48h": null,
+      "evaluated": false
     }
   ],
   "stats": {
-    "total_videos_scanned": 3,
-    "total_clips_rendered": 3,
-    "total_clips_published": 3,
-    "last_run_utc": "2026-11-28T14:54:00.333957+00:00"
+    "total_videos_scanned": 4,
+    "total_clips_rendered": 4,
+    "total_clips_published": 4,
+    "last_run_utc": "2026-11-28T23:21:36.570240+00:00"
   }
 }
