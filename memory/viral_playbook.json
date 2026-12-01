@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:00:21.132474+00:00",
+  "updated_at": "2026-12-01T08:28:09.473686+00:00",
   "game_context": {
     "title": "Grand Theft Auto VI (GTA 6)",
     "release_date": "2026-11-19",
@@ -120,7 +120,7 @@
         "HE PANICKED",
         "NO WAY BRO"
       ],
-      "weight": 0.95,
+      "weight": 0.85,
       "keywords": [
         "what",
         "bro",
@@ -249,6 +249,6 @@
   },
   "channel_stats": {
     "channel_avg_views_48h": 0.0,
-    "total_evaluated_clips": 3
+    "total_evaluated_clips": 4
   }
 }

@@ -343,14 +343,80 @@
           "scheduled_at": "2026-11-28T23:21:36Z"
         }
       },
-      "metrics_48h": null,
-      "evaluated": false
+      "metrics_48h": {
+        "views": 0,
+        "raw": {
+          "success": true,
+          "post": {
+            "request_id": "57c0d377fe5a4e4091ffe42ab7921353",
+            "profile_username": "default",
+            "post_title": "CaseOh's Hilarious Reaction to GTA 6 Gameplay! #Shorts",
+            "post_caption": "ABSOLUTE GTA CHAOS — CaseOh reacting to GTA 6 gameplay\nCredit: caseoh_\n\nOn a scale of 1-10, how chaotic is CaseOh here?\n\n#GTA6 #CaseOh #Gaming #StreamerMoments #GTA6Gameplay #ViralGaming",
+            "media_type": "video",
+            "upload_timestamp": "2026-11-28 23:21:46.591000"
+          },
+          "platforms": {
+            "youtube": {
+              "success": true,
+              "platform_post_id": "T2nCTtftG4c",
+              "post_url": "https://www.youtube.com/watch?v=T2nCTtftG4c",
+              "error_message": null,
+              "media_size_bytes": 7659493,
+              "target_linkedin_page_id": null,
+              "post_metrics": {
+                "views": 1,
+                "likes": 0,
+                "comments": 1,
+                "favorites": 0,
+                "watch_time_minutes": 0,
+                "average_view_duration_seconds": 0,
+                "average_view_percentage": 0.0,
+                "engaged_views": 0,
+                "subscribers_gained": 0,
+                "shares": 0,
+                "watch_time_seconds": 0.0,
+                "avg_watch_seconds": 0.0
+              },
+              "post_metrics_source": "platform_api",
+              "as_of": "2026-12-01T08:28:09.104428Z",
+              "next_refresh_at": "2026-12-01T08:33:09.419271Z",
+              "missing": {
+                "reach": "not_supported"
+              },
+              "profile_snapshot_at_post_date": {
+                "followers": 6,
+                "reach": 0,
+                "impressions": 32,
+                "profileViews": 0,
+                "likes": 0,
+                "comments": 3,
+                "shares": 0,
+                "saves": 0
+              },
+              "profile_snapshot_latest": {
+                "followers": 6,
+                "reach": 0,
+                "impressions": 31,
+                "profileViews": 0,
+                "likes": 0,
+                "comments": 3,
+                "shares": 0,
+                "saves": 0
+              },
+              "profile_snapshot_latest_date": "2026-11-30"
+            }
+          },
+          "as_of": "2026-12-01T08:28:09.104428Z",
+          "next_refresh_at": "2026-12-01T08:33:09.419271Z"
+        }
+      },
+      "evaluated": true
     }
   ],
   "stats": {
     "total_videos_scanned": 4,
     "total_clips_rendered": 4,
     "total_clips_published": 4,
-    "last_run_utc": "2026-11-30T18:01:01.865749+00:00"
+    "last_run_utc": "2026-12-01T08:28:51.395229+00:00"
   }
 }

@@ -81,6 +81,16 @@
       "diagnosis": "weak_0_3s_hook_or_saturation",
       "rule": "Deprioritize streamer_chaos_reaction/short_punch unless hook_impact >= 30/35",
       "recorded_at": "2026-11-24T16:50:03.316107+00:00"
+    },
+    {
+      "clip_id": "1242848888_0_26",
+      "views_48h": 0,
+      "hook_archetype": "streamer_chaos_reaction",
+      "caption_preset": "gtaclipper_pill",
+      "duration_sec": 21.33,
+      "diagnosis": "weak_0_3s_hook_or_saturation",
+      "rule": "Deprioritize streamer_chaos_reaction/short_punch unless hook_impact >= 30/35",
+      "recorded_at": "2026-12-01T08:28:09.473658+00:00"
     }
   ],
   "tool_recoveries": [
