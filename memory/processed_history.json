@@ -20,6 +20,11 @@
       "video_id": "1242848888",
       "source_url": "https://www.twitch.tv/caseoh_/clip/EntertainingArtisticPuffinJKanStyle-sa4sq_vfsuzt0vZI",
       "processed_at": "2026-11-28T23:21:36.570240+00:00"
+    },
+    {
+      "video_id": "649004074",
+      "source_url": "https://www.twitch.tv/ray__c/clip/UglyMushyCoyoteAMPEnergyCherry-5AaSIk9VC4dBrBMi",
+      "processed_at": "2026-12-05T05:37:54.252929+00:00"
     }
   ],
   "published_clips": [
@@ -411,12 +416,52 @@
         }
       },
       "evaluated": true
+    },
+    {
+      "clip_id": "649004074_0_30",
+      "video_id": "649004074",
+      "source_url": "https://www.twitch.tv/ray__c/clip/UglyMushyCoyoteAMPEnergyCherry-5AaSIk9VC4dBrBMi",
+      "engine_used": "gtaclipper_split",
+      "score": 100,
+      "hook_archetype": "streamer_chaos_reaction",
+      "hook_banner": "RAY C REACTS",
+      "caption_preset": "gtaclipper_pill",
+      "duration_sec": 30.07,
+      "scheduled_at": "2026-12-05T05:37:54Z",
+      "provider": "upload_post",
+      "request_id": "67d08402c77941599fe25283f4d39e0d",
+      "published_platforms": [
+        "youtube"
+      ],
+      "status": "published_or_queued",
+      "platforms": {
+        "youtube": {
+          "title": "Ray C Reacts to Wild GTA 6 Gameplay! #Shorts",
+          "description": "RAY C REACTS — Ray C's Crazy GTA 6 Moment\nCredit: ray__c\n\nWould you have survived this?\n\n#gta6 #gtavi #rayc #gta6clips #twitchmoments #gaming",
+          "first_comment": "Would you have survived this?",
+          "privacyStatus": "public",
+          "categoryId": "20",
+          "publishAt": "2026-12-05T05:37:54Z"
+        },
+        "tiktok": {
+          "caption": "Wait until you see what happens next in GTA 6! 💀 Would you have survived this? #gta6 #gtavi #rayc #gta6clips #twitchmoments #gaming",
+          "post_mode": "MEDIA_UPLOAD",
+          "scheduled_at": "2026-12-05T05:37:54Z"
+        },
+        "instagram": {
+          "caption": "Ray C experiencing the absolute chaos of GTA 6 live on stream. Drop a comment if you would have survived this! 🔥\nCredit: ray__c\n\nWould you have survived this?\n\n#gta6 #gtavi #rayc #gta6clips #twitchmoments #gaming",
+          "media_type": "REELS",
+          "scheduled_at": "2026-12-05T05:37:54Z"
+        }
+      },
+      "metrics_48h": null,
+      "evaluated": false
     }
   ],
   "stats": {
-    "total_videos_scanned": 4,
-    "total_clips_rendered": 4,
-    "total_clips_published": 4,
-    "last_run_utc": "2026-12-04T20:13:30.545103+00:00"
+    "total_videos_scanned": 5,
+    "total_clips_rendered": 5,
+    "total_clips_published": 5,
+    "last_run_utc": "2026-12-05T05:37:54.252929+00:00"
   }
 }
