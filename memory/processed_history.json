@@ -454,14 +454,75 @@
           "scheduled_at": "2026-12-05T05:37:54Z"
         }
       },
-      "metrics_48h": null,
-      "evaluated": false
+      "metrics_48h": {
+        "views": 0,
+        "raw": {
+          "success": true,
+          "post": {
+            "request_id": "67d08402c77941599fe25283f4d39e0d",
+            "profile_username": "default",
+            "post_title": "Ray C Reacts to Wild GTA 6 Gameplay! #Shorts",
+            "post_caption": "RAY C REACTS — Ray C's Crazy GTA 6 Moment\nCredit: ray__c\n\nWould you have survived this?\n\n#gta6 #gtavi #rayc #gta6clips #twitchmoments #gaming",
+            "media_type": "video",
+            "upload_timestamp": "2026-12-05 05:38:03.288000"
+          },
+          "platforms": {
+            "youtube": {
+              "success": true,
+              "platform_post_id": "baTrOOqj9MI",
+              "post_url": "https://www.youtube.com/watch?v=baTrOOqj9MI",
+              "error_message": null,
+              "media_size_bytes": 13894359,
+              "target_linkedin_page_id": null,
+              "post_metrics": {
+                "views": 4,
+                "likes": 1,
+                "comments": 1,
+                "favorites": 0,
+                "warnings": [
+                  "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+                ]
+              },
+              "post_metrics_source": "platform_api",
+              "as_of": "2026-12-07T05:40:41.306217Z",
+              "next_refresh_at": "2026-12-07T05:45:41.410810Z",
+              "missing": {
+                "reach": "not_supported"
+              },
+              "profile_snapshot_at_post_date": {
+                "followers": 6,
+                "reach": 0,
+                "impressions": 31,
+                "profileViews": 0,
+                "likes": 0,
+                "comments": 4,
+                "shares": 0,
+                "saves": 0
+              },
+              "profile_snapshot_latest": {
+                "followers": 6,
+                "reach": 0,
+                "impressions": 33,
+                "profileViews": 0,
+                "likes": 0,
+                "comments": 4,
+                "shares": 0,
+                "saves": 0
+              },
+              "profile_snapshot_latest_date": "2026-12-06"
+            }
+          },
+          "as_of": "2026-12-07T05:40:41.306217Z",
+          "next_refresh_at": "2026-12-07T05:45:41.410810Z"
+        }
+      },
+      "evaluated": true
     }
   ],
   "stats": {
     "total_videos_scanned": 5,
     "total_clips_rendered": 5,
     "total_clips_published": 5,
-    "last_run_utc": "2026-12-06T23:49:56.156176+00:00"
+    "last_run_utc": "2026-12-07T05:41:20.611269+00:00"
   }
 }
