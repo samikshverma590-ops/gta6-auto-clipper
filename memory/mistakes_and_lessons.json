@@ -145,6 +145,12 @@
       "failed_engine": "yt-dlp-slice",
       "error": "fiuKylDNLrv0RigCGROPNLu1UddW5by_L-krLbAiEAztnMbxFloT67F-jHoizHem975NXnHgvHpqkO0bN8xTw%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms&lsig=APaTxxMwRQIhAPcKd4kiZkNpfZd7WmR88ldxcyWpflOOmv5vXomS8EbKAiBGR9KCsCEujCTeY3gfLzFaiXLVdxFWdc06r0s_JizGEw%3D%3D.\nError opening input files: Connection timed out\n\n\nERROR: ffmpeg exited with code 146\n",
       "fallback_applied": "skip_clip"
+    },
+    {
+      "timestamp": "2026-12-24T04:30:59.372002+00:00",
+      "failed_engine": "safety-gate",
+      "error": "Rejected unsafe profanity in spoken audio for 4008356155",
+      "fallback_applied": "skip_clip"
     }
   ]
 }
