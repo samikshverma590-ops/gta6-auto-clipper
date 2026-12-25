@@ -521,8 +521,8 @@
   ],
   "stats": {
     "total_videos_scanned": 5,
-    "total_clips_rendered": 6,
+    "total_clips_rendered": 7,
     "total_clips_published": 5,
-    "last_run_utc": "2026-12-25T12:56:25.543989+00:00"
+    "last_run_utc": "2026-12-25T22:25:23.515826+00:00"
   }
 }
